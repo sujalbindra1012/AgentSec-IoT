@@ -1,0 +1,7 @@
+ALPHA,mode,malicious_devices_isolated_%,benign_devices_wrongly_blocked_%,malicious_flows_leaked_%,benign_flows_lost_%,avg_flows_before_isolation,blocks_verified,analysis_ms_per_flow,decision_us_per_flow
+0.05,trust_graded,49.2,0.0,10.56,0.0,15.47,278/278,0.1169,11.5
+0.1,trust_graded,54.34,0.0,8.2,0.0,8.46,307/307,0.1169,12.02
+0.15,trust_graded,58.76,0.25,7.19,0.39,6.79,333/333,0.1169,11.37
+0.2,trust_graded,63.89,0.25,6.53,0.42,6.16,362/362,0.1169,11.34
+0.3,trust_graded,68.5,0.51,5.73,0.7,5.36,389/389,0.1169,11.59
+0.5,trust_graded,73.81,3.54,4.83,2.42,4.83,431/431,0.1169,11.55

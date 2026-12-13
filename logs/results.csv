@@ -1,0 +1,9 @@
+,detect_only,block_on_alert,trust_graded
+malicious_devices_isolated_%,0.0,87.26,68.5
+benign_devices_wrongly_blocked_%,0.0,33.59,0.51
+malicious_flows_leaked_%,100.0,3.36,5.73
+benign_flows_lost_%,0.0,18.44,0.7
+avg_flows_before_isolation,,5.82,5.36
+blocks_verified,0/0,626/626,389/389
+analysis_ms_per_flow,0.1204,0.1204,0.1204
+decision_us_per_flow,12.89,12.32,11.97

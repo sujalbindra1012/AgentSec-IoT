@@ -1,0 +1,8 @@
+method,mal_isolated_%,ben_wrongly_blocked_%,mal_traffic_leaked_%,ben_traffic_lost_%
+1_detect_only,0.0 ± 0.0,0.0 ± 0.0,100.0 ± 0.0,0.0 ± 0.0
+2_rule_based_block,75.36 ± 1.13,28.94 ± 3.34,5.09 ± 0.1,15.89 ± 1.73
+3_block_on_alert,86.09 ± 0.84,29.65 ± 3.57,3.41 ± 0.05,16.78 ± 1.23
+4_OURS_trust_graded,68.21 ± 0.46,0.4 ± 0.14,5.79 ± 0.04,0.57 ± 0.19
+5_ablation_B_only,90.23 ± 0.38,29.14 ± 3.87,3.78 ± 0.07,17.47 ± 1.94
+6_ablation_C_only,63.65 ± 0.88,7.78 ± 1.06,6.53 ± 0.1,5.8 ± 0.43
+7_ablation_no_throttle,69.77 ± 0.86,0.61 ± 0.14,5.87 ± 0.06,0.38 ± 0.13
